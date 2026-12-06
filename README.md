@@ -25,3 +25,7 @@ Educational AI-assisted clock-drawing feature scoring prototype combining comput
 The team's offline ResNet50 baseline achieved 79.55% binary accuracy and 40% exact total-score agreement on 55 internal test images. These results are not clinical validation or evidence of live deployment performance.
 
 This individual portfolio documents a collaborative capstone; original team authorship is preserved. No restricted participant data or model files are redistributed.
+
+## Capstone final showcase
+
+[Final presentation, installation and testing guide](10_Capstone_Final/README.md)
